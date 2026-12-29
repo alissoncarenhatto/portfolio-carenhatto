@@ -1016,6 +1016,9 @@ main {
   display: flex;
   gap: 50px;
 }
+.languages {
+  margin-top: 15px;
+}
 .cv-download {
   display: flex;
   justify-content: space-between;
@@ -1043,6 +1046,13 @@ main {
 .contact-panel > p:not(.eyebrow) {
   color: var(--muted);
   margin-bottom: 24px;
+}
+.whatsapp-button {
+  border-color: #25d36666;
+}
+.whatsapp-button:hover {
+  border-color: #25d366;
+  color: #25d366;
 }
 .contact-line {
   display: flex;

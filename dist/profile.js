@@ -1,6 +1,6 @@
 const profile = {
-  "pt": {
-    "jobs": [
+  pt: {
+    jobs: [
       [
         "Mai 2025 — Atual",
         "Senior Software Engineer | Liderança Técnica",
@@ -11,7 +11,7 @@ const profile = {
           "Desenvolvimento e manutenção de bibliotecas compartilhadas e componentes reutilizáveis em múltiplas aplicações.",
           "Projetos de IA generativa com LLMs, agentes e automações para otimização de processos.",
           "Code reviews, orientação técnica e melhorias de qualidade, performance e manutenção.",
-          "Pesquisa e validação de tecnologias por POCs, em colaboração com equipes multidisciplinares."
+          "Pesquisa e validação de tecnologias por POCs, em colaboração com equipes multidisciplinares.",
         ],
         [
           "React Native",
@@ -20,8 +20,8 @@ const profile = {
           "Node.js",
           "Java",
           "LLMs",
-          "AI Agents"
-        ]
+          "AI Agents",
+        ],
       ],
       [
         "Abr 2022 — Abr 2025",
@@ -32,7 +32,7 @@ const profile = {
           "Desenvolvimento e manutenção de aplicações web com Angular.",
           "Code reviews, mentoria técnica e suporte a desenvolvedores.",
           "Planejamento de funcionalidades e definição de soluções com produto e desenvolvimento.",
-          "Colaboração em serviços backend com Node.js e Symfony (PHP)."
+          "Colaboração em serviços backend com Node.js e Symfony (PHP).",
         ],
         [
           "Angular",
@@ -40,8 +40,8 @@ const profile = {
           "Node.js",
           "Symfony",
           "PHP",
-          "Tech Leadership"
-        ]
+          "Tech Leadership",
+        ],
       ],
       [
         "Set 2020 — Abr 2022",
@@ -51,14 +51,9 @@ const profile = {
           "Desenvolvimento e manutenção de painel web para clientes com Angular, C# e .NET.",
           "Desenvolvimento e manutenção de aplicativos móveis com Xamarin.",
           "Implementação de funcionalidades, correções, manutenção evolutiva e otimização de soluções de logística.",
-          "Colaboração na definição e implementação de soluções técnicas."
+          "Colaboração na definição e implementação de soluções técnicas.",
         ],
-        [
-          "Angular",
-          "C#",
-          ".NET",
-          "Xamarin"
-        ]
+        ["Angular", "C#", ".NET", "Xamarin"],
       ],
       [
         "Abr 2019 — Ago 2020",
@@ -68,15 +63,9 @@ const profile = {
           "Desenvolvimento de sites, intranet e aplicações web com Vue.js, Laravel (PHP) e SQL.",
           "Evolução das soluções do setor de marketing e implementação de funcionalidades.",
           "Gerenciamento de hospedagem, deploy e manutenção dos ambientes.",
-          "Participação no planejamento e definição de soluções técnicas."
+          "Participação no planejamento e definição de soluções técnicas.",
         ],
-        [
-          "Vue.js",
-          "Laravel",
-          "PHP",
-          "SQL",
-          "Deployment"
-        ]
+        ["Vue.js", "Laravel", "PHP", "SQL", "Deployment"],
       ],
       [
         "Jun 2018 — Abr 2019",
@@ -87,14 +76,9 @@ const profile = {
           "Liderança do frontend, definindo estrutura, arquitetura dos componentes e padrões.",
           "Desenvolvimento de componentes reutilizáveis e funcionalidades escaláveis e de fácil manutenção.",
           "Code reviews e colaboração com a equipe backend.",
-          "Contribuição à entrega do primeiro MVP da plataforma modernizada."
+          "Contribuição à entrega do primeiro MVP da plataforma modernizada.",
         ],
-        [
-          "Angular",
-          "TypeScript",
-          "Architecture",
-          "Legacy Modernization"
-        ]
+        ["Angular", "TypeScript", "Architecture", "Legacy Modernization"],
       ],
       [
         "Nov 2015 — Mai 2018",
@@ -105,17 +89,12 @@ const profile = {
           "Implementação de funcionalidades desde a análise até a entrega.",
           "Manutenção corretiva e evolutiva, assegurando qualidade e estabilidade.",
           "Componentes reutilizáveis e melhorias de experiência do usuário.",
-          "Colaboração em soluções técnicas, estimativas e atuação em Kanban."
+          "Colaboração em soluções técnicas, estimativas e atuação em Kanban.",
         ],
-        [
-          "Angular",
-          "Java",
-          "SQL",
-          "Kanban"
-        ]
-      ]
+        ["Angular", "Java", "SQL", "Kanban"],
+      ],
     ],
-    "skills": [
+    skills: [
       [
         "&lt;/&gt;",
         "Frontend & Mobile",
@@ -127,8 +106,8 @@ const profile = {
           "JavaScript (ES6+)",
           "TypeScript",
           "Expo",
-          "CSS / SASS"
-        ]
+          "CSS / SASS",
+        ],
       ],
       [
         "{ }",
@@ -143,8 +122,8 @@ const profile = {
           "C#",
           "SQL",
           "PostgreSQL",
-          "MongoDB"
-        ]
+          "MongoDB",
+        ],
       ],
       [
         "⌘",
@@ -155,8 +134,8 @@ const profile = {
           "Micro Frontends",
           "Design Systems",
           "REST APIs",
-          "Shared Libraries"
-        ]
+          "Shared Libraries",
+        ],
       ],
       [
         "✦",
@@ -167,19 +146,10 @@ const profile = {
           "Prompt Engineering",
           "LLMs",
           "AI Agents",
-          "Automation"
-        ]
+          "Automation",
+        ],
       ],
-      [
-        "∿",
-        "DevOps & Cloud",
-        [
-          "Firebase",
-          "Docker",
-          "CI/CD",
-          "AWS"
-        ]
-      ],
+      ["∿", "DevOps & Cloud", ["Firebase", "Docker", "CI/CD", "AWS"]],
       [
         "✓",
         "Testes & Liderança",
@@ -189,13 +159,13 @@ const profile = {
           "React Testing",
           "Tech Leadership",
           "Code Review",
-          "Mentoring"
-        ]
-      ]
-    ]
+          "Mentoring",
+        ],
+      ],
+    ],
   },
-  "en": {
-    "jobs": [
+  en: {
+    jobs: [
       [
         "May 2025 — Present",
         "Senior Software Engineer | Technical Leadership",
@@ -206,7 +176,7 @@ const profile = {
           "Develop and maintain shared libraries and reusable components across applications.",
           "Work on generative AI initiatives using LLMs, AI agents and automation to streamline processes.",
           "Conduct code reviews, provide technical guidance and improve quality, performance and maintainability.",
-          "Research and validate emerging technologies through proofs of concept with cross-functional teams."
+          "Research and validate emerging technologies through proofs of concept with cross-functional teams.",
         ],
         [
           "React Native",
@@ -215,8 +185,8 @@ const profile = {
           "Node.js",
           "Java",
           "LLMs",
-          "AI Agents"
-        ]
+          "AI Agents",
+        ],
       ],
       [
         "Apr 2022 — Apr 2025",
@@ -227,7 +197,7 @@ const profile = {
           "Developed and maintained web applications using Angular.",
           "Conducted code reviews, mentored and supported developers.",
           "Collaborated with product and engineering teams on feature planning and technical solutions.",
-          "Contributed to backend services with Node.js and Symfony (PHP)."
+          "Contributed to backend services with Node.js and Symfony (PHP).",
         ],
         [
           "Angular",
@@ -235,8 +205,8 @@ const profile = {
           "Node.js",
           "Symfony",
           "PHP",
-          "Tech Leadership"
-        ]
+          "Tech Leadership",
+        ],
       ],
       [
         "Sep 2020 — Apr 2022",
@@ -246,14 +216,9 @@ const profile = {
           "Developed and maintained a customer-facing web dashboard with Angular, C# and .NET.",
           "Developed and maintained mobile applications using Xamarin.",
           "Delivered new features, bug fixes, ongoing enhancements and performance improvements for logistics solutions.",
-          "Collaborated on technical solution design and implementation."
+          "Collaborated on technical solution design and implementation.",
         ],
-        [
-          "Angular",
-          "C#",
-          ".NET",
-          "Xamarin"
-        ]
+        ["Angular", "C#", ".NET", "Xamarin"],
       ],
       [
         "Apr 2019 — Aug 2020",
@@ -263,15 +228,9 @@ const profile = {
           "Developed and maintained websites, intranet and web applications with Vue.js, Laravel (PHP) and SQL.",
           "Delivered features and continuous improvements to marketing solutions.",
           "Managed hosting, deployments and application environments.",
-          "Participated in feature planning and technical solution design."
+          "Participated in feature planning and technical solution design.",
         ],
-        [
-          "Vue.js",
-          "Laravel",
-          "PHP",
-          "SQL",
-          "Deployment"
-        ]
+        ["Vue.js", "Laravel", "PHP", "SQL", "Deployment"],
       ],
       [
         "Jun 2018 — Apr 2019",
@@ -282,14 +241,9 @@ const profile = {
           "Led frontend development, defining application structure, component architecture and engineering standards.",
           "Developed reusable components and scalable, maintainable features.",
           "Conducted code reviews and collaborated with the backend team.",
-          "Helped deliver the first MVP of the modernized platform."
+          "Helped deliver the first MVP of the modernized platform.",
         ],
-        [
-          "Angular",
-          "TypeScript",
-          "Architecture",
-          "Legacy Modernization"
-        ]
+        ["Angular", "TypeScript", "Architecture", "Legacy Modernization"],
       ],
       [
         "Nov 2015 — May 2018",
@@ -300,17 +254,12 @@ const profile = {
           "Implemented new features from requirements analysis through delivery.",
           "Delivered corrective maintenance and enhancements, supporting quality and stability.",
           "Built reusable components and improved user experience.",
-          "Collaborated on technical solutions and estimates within a Kanban team."
+          "Collaborated on technical solutions and estimates within a Kanban team.",
         ],
-        [
-          "Angular",
-          "Java",
-          "SQL",
-          "Kanban"
-        ]
-      ]
+        ["Angular", "Java", "SQL", "Kanban"],
+      ],
     ],
-    "skills": [
+    skills: [
       [
         "&lt;/&gt;",
         "Frontend & Mobile",
@@ -322,8 +271,8 @@ const profile = {
           "JavaScript (ES6+)",
           "TypeScript",
           "Expo",
-          "CSS / SASS"
-        ]
+          "CSS / SASS",
+        ],
       ],
       [
         "{ }",
@@ -338,8 +287,8 @@ const profile = {
           "C#",
           "SQL",
           "PostgreSQL",
-          "MongoDB"
-        ]
+          "MongoDB",
+        ],
       ],
       [
         "⌘",
@@ -350,8 +299,8 @@ const profile = {
           "Micro Frontends",
           "Design Systems",
           "REST APIs",
-          "Shared Libraries"
-        ]
+          "Shared Libraries",
+        ],
       ],
       [
         "✦",
@@ -362,19 +311,10 @@ const profile = {
           "Prompt Engineering",
           "LLMs",
           "AI Agents",
-          "Automation"
-        ]
+          "Automation",
+        ],
       ],
-      [
-        "∿",
-        "DevOps & Cloud",
-        [
-          "Firebase",
-          "Docker",
-          "CI/CD",
-          "AWS"
-        ]
-      ],
+      ["∿", "DevOps & Cloud", ["Firebase", "Docker", "CI/CD", "AWS"]],
       [
         "✓",
         "Testing & Leadership",
@@ -384,9 +324,9 @@ const profile = {
           "React Testing",
           "Tech Leadership",
           "Code Review",
-          "Mentoring"
-        ]
-      ]
-    ]
-  }
+          "Mentoring",
+        ],
+      ],
+    ],
+  },
 };

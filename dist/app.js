@@ -289,7 +289,7 @@ document.querySelector("#copy-email").onclick = async (e) => {
 };
 const summary = t(
   "Desenvolvedor de Software Sênior com mais de 10 anos de experiência em aplicações web, mobile e backend, utilizando React, Angular, React Native, TypeScript, Node.js, PHP, C# e Java. Experiência em liderança técnica, arquitetura, code reviews, mentoria, bibliotecas compartilhadas, APIs, integração entre sistemas, CI/CD, Docker e AWS. Atuação com IA generativa, LLMs, agentes e automação de processos, colaborando com produto e desenvolvimento. Bacharel em Sistemas de Informação com MBA em Gestão de Projetos.",
-  "Senior Software Engineer with over 10 years of experience building web, mobile and backend applications using React, Angular, React Native, TypeScript, Node.js, PHP, C# and Java. Experienced in technical leadership, architecture, code reviews, mentoring, shared libraries, APIs, system integration, CI/CD, Docker and AWS. Works with generative AI, LLMs, intelligent agents and process automation in collaboration with product and engineering teams. Holds a Bachelor’s degree in Information Systems and an MBA in Project Management.",
+  "Senior Software Engineer with over 10 years of experience building web, mobile and backend applications using React, Angular, React Native, TypeScript, Node.js, PHP, C# and Java. Experienced in technical leadership, architecture, code reviews, mentoring, shared libraries, APIs, system integration, CI/CD, Docker and AWS. Works with generative AI, LLMs, AI agents and process automation in collaboration with product and engineering teams. Holds a Bachelor’s degree in Information Systems and an MBA in Project Management.",
 );
 const education = t(
   [
@@ -302,9 +302,9 @@ const education = t(
   ],
   [
     "MBA in Project Management — Descomplica (2023)",
-    "Bachelor’s Degree in Information Systems — Unipar (2017–2020)",
+    "Bachelor’s degree in Information Systems — Unipar (2017–2020)",
     "Technical Diploma in Information Technology — Colégio Leonardo da Vinci (2012–2016)",
-    "English Language Course — FISK (2022–2024)",
+    "English course — FISK (2022–2024)",
     "Java and Angular Training — UniCISS (2014–2015)",
     "Aprender e Crescer Program — Sudotec (2013)",
   ],

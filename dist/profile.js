@@ -171,9 +171,9 @@ const profile = {
         "Senior Software Engineer | Technical Leadership",
         "CISS S.A.",
         [
-          "Web, mobile and backend development with React Native, Expo, TypeScript, Node.js and Java, including REST APIs and system integration.",
+          "Develop web, mobile and backend applications with React Native, Expo, TypeScript, Node.js and Java, including REST APIs and system integrations.",
           "Contribute to architecture decisions, technical standards and scalable, reusable solutions.",
-          "Develop and maintain shared libraries and reusable components across applications.",
+          "Develop and maintain shared libraries and reusable components across multiple applications.",
           "Work on generative AI initiatives using LLMs, AI agents and automation to streamline processes.",
           "Conduct code reviews, provide technical guidance and improve quality, performance and maintainability.",
           "Research and validate emerging technologies through proofs of concept with cross-functional teams.",
@@ -193,10 +193,10 @@ const profile = {
         "Frontend Developer",
         "Pontaltech",
         [
-          "Provided frontend technical leadership, defining engineering standards, architecture and best practices.",
+          "Provided frontend technical leadership by defining engineering standards, architecture and best practices.",
           "Developed and maintained web applications using Angular.",
-          "Conducted code reviews, mentored and supported developers.",
-          "Collaborated with product and engineering teams on feature planning and technical solutions.",
+          "Conducted code reviews, mentored developers and provided technical support.",
+          "Collaborated with product and engineering teams on feature planning and technical solution design.",
           "Contributed to backend services with Node.js and Symfony (PHP).",
         ],
         [
@@ -213,9 +213,9 @@ const profile = {
         "Full Stack Developer",
         "VIASOFT",
         [
-          "Developed and maintained a customer-facing web dashboard with Angular, C# and .NET.",
+          "Developed and maintained a customer-facing web dashboard using Angular, C# and .NET.",
           "Developed and maintained mobile applications using Xamarin.",
-          "Delivered new features, bug fixes, ongoing enhancements and performance improvements for logistics solutions.",
+          "Delivered new features, bug fixes, ongoing enhancements and performance improvements for logistics software.",
           "Collaborated on technical solution design and implementation.",
         ],
         ["Angular", "C#", ".NET", "Xamarin"],
@@ -225,7 +225,7 @@ const profile = {
         "Full Stack Developer",
         "CISS S.A.",
         [
-          "Developed and maintained websites, intranet and web applications with Vue.js, Laravel (PHP) and SQL.",
+          "Developed and maintained websites, intranet systems and web applications using Vue.js, Laravel (PHP) and SQL.",
           "Delivered features and continuous improvements to marketing solutions.",
           "Managed hosting, deployments and application environments.",
           "Participated in feature planning and technical solution design.",
@@ -237,7 +237,7 @@ const profile = {
         "Frontend Developer",
         "CISS S.A.",
         [
-          "Contributed to migrating a legacy system to a new Angular web application.",
+          "Contributed to the migration of a legacy system to a new Angular web application.",
           "Led frontend development, defining application structure, component architecture and engineering standards.",
           "Developed reusable components and scalable, maintainable features.",
           "Conducted code reviews and collaborated with the backend team.",
@@ -251,8 +251,8 @@ const profile = {
         "CISS S.A.",
         [
           "Developed enterprise web applications using Angular and Java.",
-          "Implemented new features from requirements analysis through delivery.",
-          "Delivered corrective maintenance and enhancements, supporting quality and stability.",
+          "Implemented new features from requirements analysis through production delivery.",
+          "Delivered bug fixes and enhancements while supporting quality and stability.",
           "Built reusable components and improved user experience.",
           "Collaborated on technical solutions and estimates within a Kanban team.",
         ],

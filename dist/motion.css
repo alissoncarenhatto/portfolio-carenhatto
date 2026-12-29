@@ -995,6 +995,7 @@ main {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 15px;
+  margin-bottom: 24px;
 }
 .edu {
   display: grid;
@@ -1015,9 +1016,6 @@ main {
 .language-list {
   display: flex;
   gap: 50px;
-}
-.languages {
-  margin-top: 15px;
 }
 .cv-download {
   display: flex;
@@ -1047,12 +1045,33 @@ main {
   color: var(--muted);
   margin-bottom: 24px;
 }
+.contact .button {
+  gap: 8px;
+}
+.button-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.linkedin-button {
+  background: #0a66c2;
+  border-color: #0a66c2;
+  color: #ffffff;
+}
+.linkedin-button:hover {
+  background: #0b74d1;
+  border-color: #0b74d1;
+  color: #ffffff;
+}
 .whatsapp-button {
-  border-color: #25d36666;
+  background: #25d366;
+  border-color: #25d366;
+  color: #062b18;
 }
 .whatsapp-button:hover {
-  border-color: #25d366;
-  color: #25d366;
+  background: #48df82;
+  border-color: #48df82;
+  color: #062b18;
 }
 .contact-line {
   display: flex;

@@ -23,7 +23,7 @@ Na raiz do projeto, execute:
 python3 -m http.server 8080 --directory dist
 ```
 
-Abra http://localhost:8080/ (português) ou http://localhost:8080/en.html (inglês). Edite os arquivos em dist/ diretamente.
+Abra http://localhost:8080/ (português) ou http://localhost:8080/en (inglês). Edite os arquivos em dist/ diretamente.
 
 ## Versionar no GitHub ou GitLab
 
